@@ -1,0 +1,81 @@
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#667eea,#764ba2);
+margin:0;
+padding:0;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+color:white;
+}
+
+.container{
+text-align:center;
+background:white;
+color:black;
+padding:30px;
+border-radius:10px;
+width:400px;
+}
+
+.search-section{
+margin-bottom:20px;
+}
+
+#city-input{
+padding:10px;
+width:65%;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+#search-btn{
+padding:10px 15px;
+background:#667eea;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+#search-btn:hover{
+background:#5563d1;
+}
+
+.recent-searches-section{
+margin-top:20px;
+}
+
+#recent-searches-container{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+}
+
+.recent-search-btn{
+padding:6px 14px;
+border-radius:20px;
+border:1px solid #ddd;
+background:#f0f0f0;
+cursor:pointer;
+}
+
+.recent-search-btn:hover{
+background:#667eea;
+color:white;
+}
+
+.clear-history-btn{
+margin-top:10px;
+padding:5px 10px;
+font-size:0.8rem;
+border-radius:5px;
+border:1px solid #ccc;
+cursor:pointer;
+}
+
+#weather-display{
+margin-top:20px;
+}
